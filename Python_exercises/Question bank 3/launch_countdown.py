@@ -2,9 +2,9 @@
 
 n = int(input())
 
-for i in range(n,0,-1):
-    if i%3==0:
+for i in range(n, 0, -1):
+    if i % 3 == 0:
         print("Beep")
     else:
-       print(i)
+        print(i)
 print("Go!")
