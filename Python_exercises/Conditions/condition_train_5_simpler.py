@@ -1,0 +1,13 @@
+nums = [int(input()) for _ in range(4)]
+
+s = sum(nums)
+avg = s / 4
+prod = nums[0] * nums[1] * nums[2] * nums[3]
+mx = max(nums)
+mn = min(nums)
+
+print(f"Sum : {s:.6f}")
+print(f"Average : {avg:.6f}")
+print(f"Product : {prod:.6f}")
+print(f"MAX : {mx:.6f}")
+print(f"MIN : {mn:.6f}")

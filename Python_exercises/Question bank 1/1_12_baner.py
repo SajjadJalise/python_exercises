@@ -1,0 +1,5 @@
+n = str(input())
+lense = len(n)
+print((lense + 4) * "*")
+print(f"* {n} *")
+print((lense + 4) * "*")
