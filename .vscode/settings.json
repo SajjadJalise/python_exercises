@@ -35,5 +35,6 @@
     "UP",
     "B",
     "SIM"
-  ]
+  ],
+  "python-envs.defaultEnvManager": "ms-python.python:system"
 }
