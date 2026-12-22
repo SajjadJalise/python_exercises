@@ -14,7 +14,7 @@ while True:
         break
 
 if total_price > 100000:
-    total_price = total_price - (total_price //10)  # 10% discount
+    total_price = total_price - (total_price // 10)  # 10% discount
 print(total_price)
 
 payed_price = int(input())
