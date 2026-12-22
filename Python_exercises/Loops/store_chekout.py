@@ -1,4 +1,5 @@
-# program to calculate the total price of items based on user choice and quantity and chek out
+# program to calculate the total price of items based on user choice and quantity and
+# chek out
 
 total_price = 0
 prices = {1: 20000, 2: 10000, 3: 5000}
