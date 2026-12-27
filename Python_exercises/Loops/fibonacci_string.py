@@ -2,9 +2,11 @@
 
 n = int(input())
 
-fib = "0"
+fib = []
 a, b = 0, 1
-while len(fib) < n:
-    fib += str(b)
+while b <= n:
+    fib.append(b)
     a, b = b, a + b
-print(fib)
+
+for i in range(1, n + 1):
+    print("+" if i in fib else "-", end="")
