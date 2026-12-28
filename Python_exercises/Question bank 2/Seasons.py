@@ -4,7 +4,7 @@ n = str(input())
 
 if n in ("september", "october", "november"):
     print("spring")
-elif n in ("secember", "january", "february"):
+elif n in ("december", "january", "february"):
     print("summer")
 elif n in ("march", "april", "may"):
     print("autumn")
