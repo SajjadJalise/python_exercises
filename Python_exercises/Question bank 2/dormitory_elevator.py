@@ -10,4 +10,4 @@ elif n > 8 and w <= 640:
 elif n <= 8 and w > 640:
     print("Too heavy")
 else:
-    print("No way")
+    print("No way i works")
