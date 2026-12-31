@@ -1,4 +1,5 @@
-# program to calculate parking price.
+# Quera Bank 2: Campus parking
+# First written: 8 Dey 1405 (29 Dec 2026) | What it does: parking price by hours.
 
 a = int(input())
 b = int(input())

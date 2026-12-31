@@ -1,4 +1,5 @@
-# proram to print "+" for fibonacci string and "-" for others in length n.
+# Quera Loops: Fibonacci string
+# First written: 2 Dey 1405 (23 Dec 2026) | What it does: + at Fibonacci positions, - elsewhere.
 
 n = int(input())
 

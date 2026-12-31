@@ -1,3 +1,6 @@
+# Mirror clock
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: real time from mirrored clock.
+
 a, b = map(int, input().split())
 
 real_h = (12 - a) % 12

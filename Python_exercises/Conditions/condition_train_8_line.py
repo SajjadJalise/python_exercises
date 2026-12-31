@@ -1,3 +1,6 @@
+# Horizontal or vertical line
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: checks line direction from two points.
+
 x1, y1, x2, y2 = map(int, input().split())
 
 if y1 == y2:

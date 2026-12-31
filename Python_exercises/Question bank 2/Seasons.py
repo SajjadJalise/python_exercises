@@ -1,4 +1,5 @@
-# program to check the season by month in Australia.
+# Quera Bank 2: Seasons (Australia)
+# First written: 7 Dey 1405 (28 Dec 2026) | What it does: season by month, southern hemisphere.
 
 n = str(input())
 

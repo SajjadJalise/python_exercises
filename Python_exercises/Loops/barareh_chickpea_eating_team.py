@@ -1,6 +1,6 @@
-# program to calculates the total cost for three people eating chickpeas in a shop.
+# Quera Loops: Barareh chickpea team
+# First written: 6 Dey 1405 (27 Dec 2026) | What it does: total cost by overlapping eating times.
 
-# Read the prices a, b, c
 a, b, c = map(int, input().split())
 
 # Read entry and exit times for the three people

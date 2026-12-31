@@ -1,4 +1,5 @@
-# programe to clear which place to work or not.
+# Quera Bank 2: Two jobs
+# First written: 7 Dey 1405 (28 Dec 2026) | What it does: workplace by weekday.
 
 n = str(input())
 

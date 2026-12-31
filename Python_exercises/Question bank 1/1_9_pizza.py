@@ -1,3 +1,6 @@
+# Quera Bank 1-9: Pizza
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: pizzas needed and extra slices.
+
 n = int(input())
 k = int(input())
 

@@ -1,4 +1,6 @@
-# program to print visual square of a number that has holes inside using while loop
+# Hollow square
+# First written: 1 Dey 1405 (22 Dec 2026) | What it does: prints * square border.
+
 n = int(input())
 
 row = 1

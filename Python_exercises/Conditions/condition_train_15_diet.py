@@ -1,3 +1,6 @@
+# Diet label
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: nakhor lite / rahat baash from R/Y/G counts.
+
 label = input().strip()
 
 r = label.count('R')

@@ -1,4 +1,5 @@
-# A program that reads a number n and finds the first power of 2 that is greater than n.
+# Power of two
+# First written: 1 Dey 1405 (22 Dec 2026) | What it does: first power of 2 greater than n.
 
 n = int(input())
 

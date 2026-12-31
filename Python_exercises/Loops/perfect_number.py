@@ -1,4 +1,5 @@
-# programe to check if a number is perfect number or not
+# Quera Loops: Perfect number
+# First written: 6 Dey 1405 (27 Dec 2026) | What it does: YES if divisors sum to the number.
 
 n = int(input())
 

@@ -1,4 +1,5 @@
-# Write a program that counts the number of lucky tickets in a given range. A lucky ticket is defined as a six-digit number where the sum of the first three digits equals the sum of the last three digits.
+# Quera Bank 4: Lucky ticket
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: counts 6-digit tickets with equal half sums.
 
 a = int(input())
 b = int(input())

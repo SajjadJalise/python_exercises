@@ -1,4 +1,5 @@
-# this program countdown whith loops
+# Quera Bank 3: Launch countdown
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: countdown, Beep every 3, then Go!.
 
 n = int(input())
 

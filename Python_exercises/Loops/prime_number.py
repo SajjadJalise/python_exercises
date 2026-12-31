@@ -1,4 +1,5 @@
-# program to write every prime number between a and b
+# Quera Loops: Prime numbers
+# First written: 6 Dey 1405 (27 Dec 2026) | What it does: primes between a and b.
 
 a = int(input())
 b = int(input())

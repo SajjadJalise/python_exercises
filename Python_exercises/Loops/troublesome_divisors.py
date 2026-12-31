@@ -1,4 +1,5 @@
-# program to count and sum divisors until a number n
+# Quera Loops: Troublesome divisors
+# First written: 6 Dey 1405 (27 Dec 2026) | What it does: count and sum of divisors up to n.
 
 n = int(input())
 count = 0

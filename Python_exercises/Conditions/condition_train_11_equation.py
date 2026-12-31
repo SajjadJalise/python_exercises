@@ -1,3 +1,6 @@
+# Quadratic equation
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: solves ax^2+bx+c=0, IMPOSSIBLE if none.
+
 import math
 
 def fmt(val):

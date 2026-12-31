@@ -1,3 +1,6 @@
+# For fun: prime numbers
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: list of primes below n.
+
 n = int(input("n را وارد کن: "))
 
 primes = []

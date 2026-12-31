@@ -1,4 +1,5 @@
-# program to calculate the total price of items based on user choice and quantity
+# Market shopping
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: price of chosen item x count.
 
 choice = int(input())
 count = int(input())

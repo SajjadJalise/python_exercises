@@ -1,4 +1,5 @@
-# program to print multiplication table of a number using while loop
+# Multiplication table
+# First written: 1 Dey 1405 (22 Dec 2026) | What it does: n x n table with while loops.
 
 n = int(input())
 

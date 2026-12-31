@@ -1,3 +1,6 @@
+# Quera Bank 1-11: PIN
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: digit sum and reversed number.
+
 n = int(input())
 
 a = n // 100

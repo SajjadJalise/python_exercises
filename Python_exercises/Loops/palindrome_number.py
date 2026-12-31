@@ -1,4 +1,5 @@
-# program to check if a number is palindrome or not
+# Quera Loops: Palindrome number
+# First written: 6 Dey 1405 (27 Dec 2026) | What it does: YES if number reads same reversed.
 
 n = int(input())
 

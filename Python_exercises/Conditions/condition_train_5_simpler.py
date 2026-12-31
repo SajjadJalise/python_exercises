@@ -1,3 +1,6 @@
+# Four numbers statistics
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: prints sum, average, product, max, min.
+
 nums = [int(input()) for _ in range(4)]
 
 s = sum(nums)

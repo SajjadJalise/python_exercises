@@ -1,3 +1,6 @@
+# BMI
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: calculates BMI and category.
+
 weight = int(input())
 height = float(input())
 

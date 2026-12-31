@@ -1,4 +1,5 @@
-# Program to print hourglass pattern
+# Quera Bank 4: Hourglass
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: prints hourglass star pattern.
 
 n = int(input())
 

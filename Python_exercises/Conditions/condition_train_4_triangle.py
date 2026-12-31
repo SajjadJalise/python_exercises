@@ -1,3 +1,6 @@
+# Triangle type
+# First written: 28 Azar 1405 (19 Dec 2026) | What it does: checks if sides form a triangle and its type.
+
 a = int(input())
 b = int(input())
 c = int(input())
