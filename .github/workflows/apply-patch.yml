@@ -1,0 +1,23 @@
+name: Apply exercise headers patch (temporary)
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply patch and push
+        run: |
+          git config user.name "SajjadJalise"
+          git config user.email "SajjadJalise@users.noreply.github.com"
+          git apply python-exercises-comments.patch
+          rm python-exercises-comments.patch .github/workflows/apply-patch.yml
+          git add -A
+          git status --short
+          git commit -m "Add exercise headers with dates and rename numbered files"
+          git push origin HEAD:main
